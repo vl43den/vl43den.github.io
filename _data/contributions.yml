@@ -27,12 +27,12 @@
       date: "2025-10-01"
       title: "PowerShell script rules: add CIM alias"
   open:
+    - num: 6798
+      date: "2026-12-18"
+      title: "New rule: bindfltapi.dll loaded by uncommon process"
     - num: 6359
       date: "2026-09-30"
       title: "New rule: self-deletion via choice/del command combination"
-    - num: 5744
-      date: "2025-11-06"
-      title: "New rule: bindfltapi.dll execution by suspicious process"
 
 - repo: redcanaryco/atomic-red-team
   about: "Atomic tests mapped to MITRE ATT&CK techniques, across Windows, Linux, macOS and FreeBSD."

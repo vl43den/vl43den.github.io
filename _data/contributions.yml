@@ -91,16 +91,16 @@
 - repo: Azure/Azure-Sentinel
   about: "Hunting queries, analytics and validation tooling for Microsoft Sentinel."
   prs:
+    - num: 15290
+      date: "2026-12-02"
+      title: "Risky sign-in hunts: fix the time-delta window and join kind"
+      story: /contributions/azure-sentinel-risky-signins/
     - num: 15418
       date: "2026-10-26"
       title: "KqlValidations schema: add Sentinel IdentityInfo columns"
     - num: 15144
       date: "2026-09-22"
       title: "hunt_LOLBins.yaml: repair entity mappings"
-  open:
-    - num: 15290
-      date: "2026-10-08"
-      title: "Fix riskysignins delta"
 
 - repo: SigmaHQ/pySigma
   about: "The core library that parses Sigma rules and converts them to queries."

@@ -31,10 +31,18 @@ description: "Merged pull requests to Sigma, Atomic Red Team, pySigma, Microsoft
     {% endfor %}
     {% for pr in group.prs %}
     <li>
+      {% if pr.story %}
+      <a class="row" href="{{ pr.story | relative_url }}">
+        <span class="row-title">{{ pr.title }}</span>
+        <span class="row-meta">#{{ pr.num }} &middot; {{ pr.date | date: "%b %Y" }}</span>
+        <span class="tags"><span class="tag live">read the story</span></span>
+      </a>
+      {% else %}
       <a class="row" href="https://github.com/{{ group.repo }}/pull/{{ pr.num }}" target="_blank" rel="noopener">
         <span class="row-title">{{ pr.title }}</span>
         <span class="row-meta">#{{ pr.num }} &middot; {{ pr.date | date: "%b %Y" }}</span>
       </a>
+      {% endif %}
     </li>
     {% endfor %}
   </ul>

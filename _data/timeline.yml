@@ -1,6 +1,10 @@
 # Newest first. Add an entry here and it shows up on the homepage.
 # Fields: date (free text), title, desc, url (optional; internal path or full https:// link)
 # Upstream PRs are dated by when they merged.
+- date: "Dec 2026"
+  title: "Risky sign-in hunting fix merged into Microsoft Sentinel"
+  desc: "Fixed a time-delta check that let unrelated events match, and a join that dropped all but one event per user, across four hunting queries. Shipped in the Business Email Compromise solution 3.2.4."
+  url: /contributions/azure-sentinel-risky-signins/
 - date: "Oct 2026"
   title: "Sentinel KQL validation schema update merged"
   desc: "Added the IdentityInfo columns to the KqlValidations schema in Azure/Azure-Sentinel. Earlier in the month, the Kerberos ticket request rule fix merged into SigmaHQ/sigma."
